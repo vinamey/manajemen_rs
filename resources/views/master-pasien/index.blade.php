@@ -15,9 +15,7 @@
         padding: 5px 0 30px;
     }
 
-    /* =====================================================
-       HEADER HALAMAN
-    ====================================================== */
+    
     .pasien-page-header {
         display: flex;
         align-items: center;
